@@ -1,5 +1,7 @@
 # DevOps Interview Lab
 
+[![Support me on Patreon](https://img.shields.io/badge/Patreon-Support_Me-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/ManicShadow)
+
 A mobile-first app for practising DevOps interviews. Live site: https://manicshadow.github.io/devops-interview-lab/
 
 It has two tabs:
